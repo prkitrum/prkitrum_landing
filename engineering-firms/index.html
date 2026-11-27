@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KM7R4X2"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitrum | Engineering firm for live products where mistakes are expensive</title>
+<meta name="description" content="Kitrum is an engineering firm for funded product companies with live systems: architecture, migrations and AI-built codebases, owned by a named engineer. Clutch 5.0, 70+ reviews.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" href="fonts/SuisseIntl-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="canonical" href="https://clutch.kitrum.com/engineering-firms/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitrum">
+<meta property="og:title" content="Kitrum | Engineering firm for live products where mistakes are expensive">
+<meta property="og:description" content="Architecture, migrations and AI-built codebases for funded product companies with live systems. Clutch 5.0, 70+ reviews, 200+ projects delivered.">
+<meta property="og:url" content="https://clutch.kitrum.com/engineering-firms/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kitrum | Engineering firm for live products where mistakes are expensive">
+<meta name="twitter:description" content="Architecture, migrations and AI-built codebases for funded product companies with live systems. Clutch 5.0, 70+ reviews, 200+ projects delivered.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Kitrum",
+  "url": "https://kitrum.com/",
+  "sameAs": [
+    "https://www.linkedin.com/company/kitrum/",
+    "https://www.facebook.com/wekitrum/",
+    "https://twitter.com/KitRUM_LLC",
+    "https://www.instagram.com/kitrum.team/",
+    "https://www.youtube.com/@kitrum/",
+    "https://www.tiktok.com/@kitrum.team"
+  ]
+}
+</script>
+<style>
+/* ============================================================
+   DESIGN SYSTEM v3 — "Collective OS" reference applied to Kitrum.
+   Black floating pill nav, cream canvas, product-dashboard hero,
+   icon+dashboard zigzag rows for services. Font kept: Suisse Intl
+   Book. Brand accent kept: cyan (locked across v1/v2/v3).
+   ============================================================ */
+@font-face{
+  font-family:'Suisse Intl Book';
+  src:url('fonts/SuisseIntl-Book.woff2') format('woff2');
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+}
+:root{
+  --ink:#171310;
+  --ink-soft:#3a352e;
+  --muted:#383838;
+  --faint:rgba(0,0,0,.5);
+  --cream:#f5f5f5;
+  --cream-2:#ece5d8;
+  --card:#ffffff;
+  --border:rgba(23,19,16,.10);
+  --dark:#171717;
+  --dark-2:#211d18;
+  --accent:#36d8dc;
+  --accent-ink:#063f3e;
+  --good:#1a9c5e;
+  --warn:#c98a1f;
+  --error:#c0392b;
+
+  --font:'Suisse Intl Book', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius-card:24px;
+  --radius-sm:12px;
+  --page-max:1200px;
+  --section-gap:112px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+html,body{overflow-x:hidden;max-width:100%;}
+body{
+  margin:0;background:var(--cream);color:var(--ink-soft);
+  font-family:var(--font);font-weight:400;line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+.container{max-width:var(--page-max);margin:0 auto;padding:0 32px;}
+h1,h2,h3,h4{margin:0;color:var(--ink);font-weight:700;letter-spacing:-.02em;}
+/* typography: balanced headings, no orphan words in body text */
+h1,h2,h3,h4,.quote-text,.faq-q{text-wrap:balance;}
+p,.lede,.faq-a-inner,.carousel-quote,.carousel-src span{text-wrap:pretty;}
+main{overflow-x:hidden;}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--font);font-size:14px;font-weight:600;cursor:pointer;border:none;border-radius:9999px;padding:14px 22px;transition:transform .3s cubic-bezier(.16,1,.3,1), background-color .25s;}
+.btn:hover{transform:translateY(-2px);}
+.btn-dark{background:var(--ink);color:#fff;}
+.btn-accent{background:var(--accent);color:var(--ink);}
+.link{font-size:14px;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:6px;}
+.link svg{transition:transform .3s ease;}
+.link:hover svg{transform:translateX(4px);}
+
+/* ===== NAV — black floating pill, fixed ===== */
+.nav-wrap{position:fixed;top:20px;left:0;right:0;z-index:200;display:flex;justify-content:center;padding:0 20px;}
+.nav-pill{
+  display:flex;align-items:center;gap:36px;
+  background:var(--ink);color:#fff;border-radius:9999px;
+  padding:10px 12px 10px 20px;box-shadow:0 12px 30px rgba(23,19,16,.22);
+}
+.nav-logo{display:flex;align-items:center;}
+.nav-logo img{display:block;height:20px;width:auto;}
+.nav-links{display:flex;gap:26px;font-size:13.5px;font-weight:500;color:rgba(255,255,255,.68);}
+.nav-links a:hover{color:#fff;}
+.nav-cta{background:#fff;color:var(--ink);border-radius:9999px;padding:10px 18px;font-size:13.5px;font-weight:700;transition:background-color .3s ease;}
+.nav-cta:hover{background:var(--accent);color:var(--ink);}
+.nav-toggle{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:6px;}
+.nav-toggle .icon-close{display:none;}
+.nav-toggle.open .icon-menu{display:none;}
+.nav-toggle.open .icon-close{display:block;}
+.mobile-menu{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;background:#fff;border-radius:20px;padding:10px;box-shadow:0 20px 50px rgba(23,19,16,.2);}
+.mobile-menu.open{display:flex;flex-direction:column;gap:2px;}
+.mobile-menu a{padding:12px 14px;font-size:14px;font-weight:600;color:var(--ink);border-radius:10px;}
+.mobile-menu a:hover{background:var(--cream);}
+.mobile-menu a.btn{margin-top:6px;justify-content:center;color:#fff;border-radius:9999px;}
+
+/* ===== HERO ===== */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 40px;box-sizing:border-box;
+  background-image:repeating-linear-gradient(90deg, rgba(23,19,16,.035) 0px, rgba(23,19,16,.035) 1px, transparent 1px, transparent 64px);
+}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease, transform .7s cubic-bezier(.16,1,.3,1);}
+.reveal.in{opacity:1;transform:none;}
+.hero .container{position:relative;z-index:1;width:100%;}
+.hero-split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+.eyebrow-pill{
+  display:inline-flex;align-items:center;gap:8px;background:transparent;color:#000;
+  border:1px solid rgba(0,0,0,.4);border-radius:9999px;padding:8px 16px 8px 8px;font-size:12.5px;font-weight:600;margin-bottom:28px;
+}
+.eyebrow-pill .badge-new{background:var(--accent);color:#000;border-radius:9999px;padding:3px 9px;font-size:11px;letter-spacing:.04em;}
+.hero h1{font-size:clamp(2.2rem, 1rem + 2.4vw, 3.2rem);line-height:1.12;max-width:14ch;margin:0 0 24px;}
+.hero .lede{font-size:17px;color:var(--muted);max-width:46ch;margin:0 0 36px;}
+
+/* ===== TRUST BADGES — static grid under the hero copy ===== */
+.hero-split > *{min-width:0;}
+.badge-grid{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:520px;}
+.badge-grid li{margin:0;}
+.badge-grid a,.badge-grid .badge-tile{display:flex;align-items:center;justify-content:center;height:64px;background:transparent;border:1px solid rgba(0,0,0,.15);border-radius:var(--radius-sm);padding:4px 8px;transition:background-color .25s ease;}
+.badge-grid a:hover,.badge-grid .badge-tile:hover{background:var(--card);}
+.badge-grid img{width:100%;height:100%;object-fit:contain;}
+.badge-grid.is-clone{display:none;}
+.badge-marquee{max-width:520px;}
+
+/* ===== CLUTCH NUMBERS — light strip right under the hero ===== */
+.clutch-strip{padding:0 0 8px;}
+.clutch-stats{display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);}
+.clutch-stat{padding:22px 20px;text-align:center;border-left:1px solid var(--border);}
+.clutch-stat:first-child{border-left:none;}
+.clutch-stat b{display:block;font-size:28px;font-weight:700;color:var(--ink);letter-spacing:-.02em;}
+.clutch-stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;}
+
+/* ===== OPENAI — compact partner block ===== */
+.openai-card{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);padding:40px;}
+.openai-card .openai-visual{display:block;}
+.openai-card .openai-visual img{display:block;width:100%;height:auto;border-radius:16px;}
+.openai-card .tag{display:inline-block;background:transparent;border-color:rgba(0,0,0,.3);margin-bottom:16px;}
+.openai-card .btn{margin-top:4px;}
+.openai-card h2{font-size:clamp(1.5rem,1rem + 1.2vw,2rem);line-height:1.2;margin:0 0 12px;max-width:22ch;text-wrap:balance;}
+.openai-card p{font-size:15.5px;color:var(--muted);margin:0 0 18px;max-width:60ch;}
+
+/* ===== DASHBOARD SHOWCASE — light bg, sits flush above the dark stats band ===== */
+.dash-showcase{
+  position:relative;overflow:hidden;padding:40px 0 0;
+  background-image:repeating-linear-gradient(90deg, rgba(23,19,16,.035) 0px, rgba(23,19,16,.035) 1px, transparent 1px, transparent 64px);
+}
+.dash-wrap{position:relative;z-index:1;max-width:var(--page-max);margin:0 auto;padding:0 32px;}
+
+/* ===== STATS BAND — dark photo bg, 120px top/bottom, numbers only ===== */
+.dash-band{position:relative;overflow:hidden;color:#fff;padding:120px 0;background:var(--dark);}
+.dash-band .parallax-bg{background-image:url('bg-img.webp');}
+.dash-band .container{position:relative;z-index:1;}
+.parallax-bg{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;background-position:center 50%;z-index:0;}
+.band-stats{display:grid;grid-template-columns:repeat(3,1fr);}
+.band-stat{padding:0 16px;text-align:center;}
+.band-stat b{display:block;font-size:52px;font-weight:700;color:#fff;white-space:nowrap;}
+.band-stat span{display:block;font-size:11.5px;color:rgba(255,255,255,.65);margin-top:6px;}
+.dashboard{
+  position:relative;background:var(--card);border:1px solid var(--border);border-radius:28px 28px 0 0;
+  overflow:hidden;text-align:left;
+}
+.dash-topbar{display:flex;align-items:center;padding:16px 24px;border-bottom:1px solid var(--border);}
+.dash-brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;}
+.dash-brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}
+.dash-body{display:grid;grid-template-columns:1fr;min-height:340px;}
+.dash-main{padding:26px 28px;}
+.dash-main h4{font-size:20px;margin:0 0 4px;}
+.dash-main .sub{font-size:13px;color:var(--muted);margin-bottom:22px;}
+.dash-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:14px;}   /* same 14px between every dashboard block */
+.dash-stat{display:flex;flex-direction:column;background:var(--cream);border-radius:14px;padding:14px 16px;}
+.dash-stat .value{margin-top:auto;}   /* label on top, number on the bottom edge when a label wraps */
+.dash-stat .label{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--faint);margin-bottom:8px;}
+.dash-stat .value{font-size:19px;font-weight:700;color:var(--ink);}
+.dash-progress-row{background:var(--cream);border-radius:14px;padding:16px 18px;}
+.dash-progress-row .top{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:10px;}
+.dash-progress-track{height:8px;border-radius:9999px;background:var(--border);overflow:hidden;}
+.dash-progress-fill{height:100%;border-radius:9999px;background:var(--accent);}
+.dashboard .dash-progress-fill{transition:width 1.6s cubic-bezier(.16,1,.3,1);}
+
+/* ===== SECTION SCAFFOLD ===== */
+section.block{padding:var(--section-gap) 0;}
+#reviews{padding-bottom:calc(var(--section-gap) * .55);}   /* tighter gap from Clutch reviews to the Kitrum dashboard */
+.section-head{max-width:640px;margin:0 auto 64px;text-align:center;}
+.section-head .kicker{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:#fff;border-radius:9999px;padding:7px 14px;font-size:11.5px;font-weight:600;margin-bottom:20px;}
+.section-head h2{font-size:clamp(1.9rem,1rem + 2vw,2.6rem);line-height:1.15;margin:0 0 14px;}
+.section-head p{font-size:16px;color:var(--muted);margin:0;}
+.section-head.light h2,.section-head.light .kicker{color:#fff;}
+.section-head.light .kicker{background:rgba(255,255,255,.12);}
+.section-head.light p{color:rgba(255,255,255,.6);}
+
+/* ===== SERVICES — icon + dashboard zigzag rows ===== */
+.svc-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 0;border-top:1px solid var(--border);}
+.svc-row:last-child{padding-bottom:0;}   /* no closing line; space below matches the space above */
+.svc-row.reverse .svc-text{order:2;}
+.svc-row.reverse .svc-visual{order:1;}
+.svc-head{display:flex;align-items:center;gap:16px;margin-bottom:20px;}
+.svc-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none;}
+.svc-icon.tone-a{background:#fde3cf;color:#b5581c;}
+.svc-icon.tone-b{background:#e3ddfb;color:#5b3fd9;}
+.svc-icon.tone-c{background:#dcf3e3;color:#1a9c5e;}
+.svc-icon.tone-d{background:#dcecfb;color:#1e6fb8;}
+.svc-step{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(0,0,0,.5);margin-bottom:0;}
+.svc-text h3{font-size:26px;margin:0 0 12px;}
+.svc-text p{font-size:15.5px;color:var(--muted);margin:0 0 20px;max-width:42ch;}
+
+.svc-visual{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);padding:24px;box-shadow:0 20px 50px -25px rgba(23,19,16,.3);}
+.svc-visual .vh{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+.svc-visual .vh .who{display:flex;align-items:center;gap:10px;}
+.svc-visual .vh .avatar{width:36px;height:36px;border-radius:10px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;}
+/* initials take the colour of their service icon */
+.svc-visual .vh .avatar.tone-a{background:#fde3cf;color:#b5581c;}
+.svc-visual .vh .avatar.tone-b{background:#e3ddfb;color:#5b3fd9;}
+.svc-visual .vh .avatar.tone-c{background:#dcf3e3;color:#1a9c5e;}
+.svc-visual .vh .avatar.tone-d{background:#dcecfb;color:#1e6fb8;}
+.svc-visual .vh .name{font-size:14px;font-weight:700;}
+.svc-visual .vh .meta{font-size:11.5px;color:var(--muted);}
+.status-dot{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--good);}
+.status-dot i{width:7px;height:7px;border-radius:50%;background:var(--good);}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;}
+.tag{font-size:11.5px;font-weight:600;border-radius:9999px;padding:5px 11px;background:var(--cream);color:var(--ink-soft);border:1px solid rgba(0,0,0,.5);}
+.case-body .tag,.carousel-card .tag{background:transparent;border-color:rgba(0,0,0,.3);}
+.tag.dark{background:var(--ink);color:#fff;}
+.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px;}
+.mini-stat{background:var(--cream);border-radius:12px;padding:12px;}
+.mini-stat .l{font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--faint);}
+.mini-stat .v{font-size:16px;font-weight:700;color:var(--ink);}
+.svc-visual > :last-child{margin-bottom:0;margin-top:auto;}   /* same padding on every side; last row sits on the bottom edge */
+/* when a card is stretched to match the first one, its main block fills the extra height:
+   stat tiles grow (label on top, number on the bottom), checklist rows grow equally; padding stays equal on all sides */
+.svc-visual .vh{margin-bottom:24px;}
+.svc-visual .mini-stats,.svc-visual .checklist{flex:1 1 auto;}
+.svc-visual .mini-stats{grid-auto-rows:1fr;}
+.svc-visual .mini-stat{display:flex;flex-direction:column;}
+.svc-visual .mini-stat .v{margin-top:auto;padding-top:14px;}
+.svc-visual .checklist .row{flex:1 1 0;}
+.checklist{display:flex;flex-direction:column;gap:8px;}
+.checklist .row{display:flex;align-items:center;justify-content:between;gap:10px;background:var(--cream);border-radius:10px;padding:10px 12px;font-size:12.5px;}
+.checklist .row .ok{width:16px;height:16px;border-radius:50%;background:var(--good);color:#fff;display:flex;align-items:center;justify-content:center;flex:none;}
+.checklist .row .t{flex:1;}
+.checklist .row .p{color:var(--faint);font-size:11px;}
+
+/* ===== WHY KITRUM — dark feature bento ===== */
+.why-block{background:var(--dark);color:#fff;}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.why-card{background:rgba(255,255,255,.04);border-radius:20px;padding:26px;}
+.why-card .ic{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--accent);}
+.why-card h4{color:#fff;font-size:16.5px;margin:0 0 8px;}
+.why-card p{font-size:13.5px;color:rgba(255,255,255,.6);margin:0;}
+
+
+/* ===== CASE STUDIES ===== */
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.case-card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);overflow:hidden;transition:transform .3s cubic-bezier(.16,1,.3,1), opacity .7s ease;}
+.case-body .link::after{content:"";position:absolute;inset:0;}
+.case-card:hover{transform:translateY(-4px);}
+.case-card--featured{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;}
+.case-media{overflow:hidden;aspect-ratio:4/3;}
+.case-card--featured .case-media{height:100%;aspect-ratio:auto;min-height:300px;}
+.case-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s cubic-bezier(.16,1,.3,1);}
+.case-card:hover .case-media img{transform:scale(1.06);transition:transform 1.2s cubic-bezier(.16,1,.3,1);}
+.case-body{padding:26px;}
+.case-card--featured .case-body{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;}
+.case-card h4{font-size:26px;margin:12px 0 16px;line-height:1.25;}
+@media (min-width:961px){
+  /* desktop: in the two smaller case cards "View case" sits on the bottom edge, so both links line up */
+  .case-card:not(.case-card--featured){display:flex;flex-direction:column;}
+  .case-card:not(.case-card--featured) .case-body{flex:1;display:flex;flex-direction:column;align-items:flex-start;}
+  .case-card:not(.case-card--featured) .case-body .link{margin-top:auto;}
+}
+
+/* ===== TESTIMONIAL CAROUSEL — 2-up on desktop, full content width ===== */
+.carousel-wrap{width:100%;}
+.carousel-track{
+  display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.carousel-track::-webkit-scrollbar{display:none;}
+.carousel-card{
+  flex:0 0 calc(50% - 10px);scroll-snap-align:start;text-align:left;
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);
+  padding:40px 36px;
+}
+.stars{color:var(--warn);font-size:14px;margin-bottom:16px;}
+.stars .rating{color:var(--ink);font-weight:700;margin-left:6px;}
+.carousel-src-row{display:flex;align-items:center;gap:12px;}
+.avatar-lg{width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;flex:none;margin:0;}
+.avatar-lg.tone-a{background:#fde3cf;color:#b5581c;}
+.avatar-lg.tone-b{background:#e3ddfb;color:#5b3fd9;}
+.avatar-lg.tone-c{background:#dcf3e3;color:#1a9c5e;}
+.avatar-lg.tone-d{background:#dcecfb;color:#1e6fb8;}
+.carousel-card{display:flex;flex-direction:column;min-width:0;}          /* never wider than its 50% slot */
+.carousel-track{align-items:stretch;}                                     /* all cards as tall as the tallest */
+.carousel-card > .tag{align-self:flex-start;margin-top:auto;}
+.carousel-src-row{margin-bottom:20px;}
+.carousel-quote{font-size:17px;line-height:1.5;color:var(--ink);margin:0 0 24px;font-weight:500;}
+.carousel-src b{display:block;font-size:14px;}
+.carousel-src span{display:block;font-size:12.5px;line-height:1.2;color:var(--muted);margin-top:4px;}
+.carousel-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:28px;}
+.car-btn{-webkit-appearance:none;appearance:none;padding:0;color:var(--ink);width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background-color .2s;}
+.car-btn:hover{background:var(--cream);}
+.dots{display:flex;gap:7px;}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--border);cursor:pointer;}
+.dot.active{background:var(--ink);}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:100%;}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:10px;cursor:pointer;}
+.faq-q{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:16px;font-weight:600;color:var(--ink);}
+.faq-chev svg{transition:transform .3s ease;}
+.faq-item.open .faq-chev svg{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;font-size:14.5px;color:var(--muted);line-height:1.6;transition:max-height .3s ease;}
+.faq-a-inner{padding-top:14px;max-width:65ch;}
+.faq-item.open .faq-a{max-height:200px;}
+
+/* ===== FINAL CTA ===== */
+.cta-band{position:relative;overflow:hidden;color:#fff;background:var(--dark);}
+.cta-band .parallax-bg{background-image:url('bg-img.webp');}
+.cta-band .container{position:relative;z-index:1;}
+.cta-inner{display:grid;grid-template-columns:1fr .85fr;gap:64px;align-items:center;}
+.cta-band h2{color:#fff;font-size:clamp(1.9rem,1rem + 2vw,2.6rem);line-height:1.2;margin:0 0 16px;max-width:16ch;}
+.cta-band p{color:rgba(255,255,255,.75);font-size:16px;margin:0 0 28px;max-width:40ch;}
+.cta-form-card{background:#fff;border-radius:var(--radius-card);padding:32px;color:var(--ink-soft);box-shadow:0 24px 60px rgba(23,19,16,.1);}
+.cta-form-card h3{font-size:19px;margin:0 0 6px;}
+.cta-form-card .sub{font-size:13.5px;color:var(--muted);margin-bottom:22px;}
+.cta-field{margin-bottom:20px;}
+.cta-field label{display:block;font-size:12px;font-weight:600;margin-bottom:6px;color:var(--ink-soft);}
+.cta-field input,.cta-field textarea{
+  width:100%;font-family:var(--font);font-size:14px;color:var(--ink-soft);
+  padding:12px 14px;border:1px solid var(--border);border-radius:12px;
+  background:#fff;outline:none;transition:border-color .2s, box-shadow .2s;
+}
+.cta-field input:focus,.cta-field textarea:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(23,19,16,.1);}
+.cta-field textarea{resize:vertical;min-height:60px;}
+.cta-form-card .btn{width:100%;justify-content:center;margin-top:4px;}
+.cta-form-card .btn:disabled{opacity:.6;cursor:default;}
+.cta-form-note{font-size:11px;color:var(--faint);margin-top:12px;text-align:center;}
+.cta-form-note.success{color:var(--good);font-weight:600;}
+.cta-form-note.error{color:var(--error);font-weight:600;}
+/* both lead forms (hero + final CTA): same size, field spacing and textarea; only the CTA one has a title */
+.cta-form-card{padding:44px 40px;}
+.cta-form-card .cta-field{margin-bottom:26px;}
+.cta-form-card .cta-field label{margin-bottom:8px;}
+.cta-form-card .cta-field input,.cta-form-card .cta-field textarea{padding:14px 16px;}
+.cta-form-card .cta-field textarea{min-height:96px;}
+.cta-form-card .btn{margin-top:10px;padding:16px 22px;}
+.cta-form-card .cta-form-note{margin-top:16px;}
+
+/* ===== QUOTE — above the final CTA ===== */
+.quote-block{text-align:center;padding-bottom:56px;}
+.quote-text{font-size:clamp(1.9rem,1rem + 2.6vw,3rem);line-height:1.15;font-weight:700;color:var(--ink);max-width:32ch;margin:0 auto 20px;}
+.quote-text .word{display:inline-block;opacity:.12;}
+.quote-avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 16px;}
+.quote-src{font-size:14px;color:var(--muted);line-height:1.6;}
+.quote-src b{color:var(--ink);}
+
+/* ===== FOOTER ===== */
+footer{background:var(--dark);color:rgba(255,255,255,.55);padding:48px 0;font-size:13px;border-top:1px solid rgba(255,255,255,.08);}
+.footer-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.footer-links{display:flex;gap:26px;}
+.footer-links a:hover{color:#fff;}
+
+@media (max-width:960px){
+  .nav-pill{width:100%;justify-content:space-between;}
+  .nav-links{display:none;}
+  .nav-toggle{display:flex;}
+  .nav-cta{display:none;}
+  .cta-inner{grid-template-columns:1fr;gap:32px;}
+  .hero-split{grid-template-columns:1fr;gap:32px;}
+    .dash-stats{grid-template-columns:repeat(2,1fr);}
+  .svc-row{grid-template-columns:1fr;gap:32px;}
+  .svc-row.reverse .svc-text{order:1;}
+  .svc-row.reverse .svc-visual{order:2;}
+  .why-grid{grid-template-columns:1fr 1fr;}
+  .case-grid{grid-template-columns:1fr;}
+  .case-card--featured{grid-template-columns:1fr;}
+  .container{padding:0 20px;}
+  .dash-wrap{padding:0 20px;}                                 /* dashboard spans the same grid as the content */
+  .cta-field input,.cta-field textarea{font-size:16px;}
+  .clutch-stats{grid-template-columns:repeat(4,1fr);}
+  .clutch-stat:last-child{grid-column:1 / -1;border-left:none;border-top:1px solid var(--border);}
+  .openai-card{grid-template-columns:1fr;gap:24px;padding:28px;}
+  .cta-form-card{padding:32px 24px;}
+}
+@media (max-width:760px){
+  /* badges: endless horizontal loop. Two identical lists sit side by side (same 10px gap as between badges);
+     JS scrolls the strip left and jumps back by exactly one list width, so the loop has no seam.
+     It scrolls instead of using CSS transforms because iOS Safari drew the moving badges out of place. */
+  .badge-marquee{max-width:none;margin:0 -20px 28px;overflow:hidden;}
+  .badge-track{display:flex;width:max-content;}
+  .badge-grid{display:flex;flex:none;max-width:none;margin:0;padding-right:10px;}
+  .badge-grid li{flex:0 0 168px;width:168px;min-width:168px;}   /* explicit width: Safari sizes the strip from it, not from the logos */
+  .badge-grid.is-clone{display:flex;}
+  .badge-grid a,.badge-grid .badge-tile{height:68px;padding:4px 6px;}
+  .hero .lede{margin-bottom:24px;}
+  .carousel-card{flex:0 0 100%;}
+}
+@media (min-width:768px) and (max-width:1024px){
+  .container{padding:0 60px;}
+  .dash-wrap{padding:0 60px;}
+  .nav-wrap{padding:0 60px;}
+  .hero h1{font-size:clamp(3.3rem, 1.5rem + 3.6vw, 4.8rem);}
+}
+@media (min-width:561px) and (max-width:1024px){
+  .hero{padding-top:150px;}                                   /* 1) more room under the nav */
+  .hero h1{max-width:12.3em;}                                 /* H1 in three lines on tablets (width tied to font size) */
+  .openai-card{grid-template-columns:1fr;gap:28px;}           /* 6) banner on its own row, full width */
+  .carousel-card{padding:28px 24px;}                          /* 4) tighter review cards */
+  .carousel-card > .tag{font-size:10.5px;padding:5px 10px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;}
+  .band-stat b{font-size:40px;}                               /* 5) smaller numbers, NPS stays on one line */
+  .cta-band h2{max-width:none;}                               /* 7) final CTA title in two lines */
+}
+@media (min-width:761px) and (max-width:1024px){
+  .badge-marquee,.badge-grid{max-width:none;}                 /* 2) badges span the full grid width */
+}
+@media (min-width:961px) and (max-width:1024px){
+  .cta-band h2{font-size:1.8rem;}                             /* 7) two-column CTA on landscape tablets: still two lines */
+  .hero h1{font-size:2.5rem;}                                 /* H1 still three lines next to the form */
+}
+@media (max-width:560px){
+  .hero{padding-top:160px;}
+  .carousel-card{padding:28px 22px;}                         /* tighter Clutch review cards on phones */
+  .case-card h4{font-size:22px;}                              /* long case titles fit narrow phones */
+  .why-grid{grid-template-columns:1fr;}
+  .band-stats{grid-template-columns:1fr;row-gap:24px;}
+  .mini-stats{grid-template-columns:1fr;}
+  .clutch-stats{grid-template-columns:1fr 1fr;}
+  .clutch-stat{border-left:none;border-top:1px solid var(--border);}
+  .clutch-stat:nth-child(even){border-left:1px solid var(--border);}
+  .clutch-stat:nth-child(-n+2){border-top:none;}
+  .clutch-stat:last-child{grid-column:1 / -1;border-left:none;}
+  :root{--section-gap:80px;}
+}
+@media (prefers-reduced-motion: reduce){
+  .badge-marquee{overflow-x:auto;}
+  .badge-grid.is-clone{display:none;}
+  html{scroll-behavior:auto;}
+  .btn,.case-card,.why-card,.case-media img{transition:none;}
+}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KM7R4X2"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ NAV ============ -->
+<div class="nav-wrap">
+  <nav class="nav-pill" style="position:relative;">
+    <a class="nav-logo" href="#"><img src="header-logo.svg" alt="Kitrum" width="75" height="20"></a>
+    <div class="nav-links">
+      <a href="#service">Services</a>
+      <a href="#work">Cases</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://kitrum.com/" target="_blank" rel="noopener">Go to website</a>
+    </div>
+    <a class="nav-cta" href="#talk">Talk to an engineer</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#service">Services</a>
+      <a href="#work">Cases</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://kitrum.com/" target="_blank" rel="noopener">Go to website</a>
+      <a class="btn btn-dark" href="#talk">Talk to an engineer</a>
+    </div>
+  </nav>
+</div>
+
+<!-- ============ HERO — screen 1: left text, right form ============ -->
+<header class="hero">
+  <div class="container hero-split">
+    <div>
+      <span class="eyebrow-pill"><span class="badge-new">NEW</span> Live-Product Engineering</span>
+      <h1>Engineering for live products where mistakes are expensive</h1>
+      <p class="lede">We review architecture, run migrations and take over AI-built codebases for funded product companies with real users and revenue. One named engineer owns the result.</p>
+      <!-- Badge files are placeholders: replace the SVGs in /badges with the designer's files, keep the same names and alt text -->
+      <div class="badge-marquee">
+      <ul class="badge-grid" aria-label="Ratings, awards and certifications">
+        <li><a href="https://clutch.co/profile/kitrum" target="_blank" rel="noopener"><img src="badges/clutch-rating.svg" alt="Clutch rating 5.0 from 70+ verified reviews" width="132" height="48"></a></li>
+        <li><a href="https://clutch.co/profile/kitrum" target="_blank" rel="noopener"><img src="badges/clutch-global-2026.svg" alt="2026 Clutch Global Award Winner" width="132" height="48"></a></li>
+        <li><a href="https://clutch.co/profile/kitrum" target="_blank" rel="noopener"><img src="badges/clutch-global-2025.svg" alt="Clutch Global 2025" width="132" height="48"></a></li>
+        <li><span class="badge-tile"><img src="badges/iso-27001.svg" alt="ISO 27001 certified" width="132" height="48"></span></li>
+        <li><span class="badge-tile"><img src="badges/ft-fastest-growing.svg" alt="Financial Times Fastest-Growing Companies, #77" width="132" height="48"></span></li>
+        <li><span class="badge-tile"><img src="badges/openai-select-partner.svg" alt="OpenAI Select Partner" width="132" height="48"></span></li>
+      </ul>
+      </div>
+    </div>
+    <div class="cta-form-card" id="talk">
+      <form onsubmit="handleLeadSubmit(event);">
+        <input type="hidden" name="clutch_category" value="engineering">
+        <div class="cta-field"><label for="qname">Name</label><input id="qname" type="text" placeholder="Jane Novak" required></div>
+        <div class="cta-field"><label for="qemail">Work email</label><input id="qemail" type="email" placeholder="jane@company.com" required></div>
+        <div class="cta-field"><label for="qcompany">Company</label><input id="qcompany" type="text" placeholder="Company name" required></div>
+        <div class="cta-field"><label for="qproject">What are you working on?</label><textarea id="qproject" placeholder="A couple of sentences is enough."></textarea></div>
+        <button class="btn btn-dark" type="submit">Talk to an engineer</button>
+      </form>
+      <div class="cta-form-note">A named engineer reviews your message directly.</div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ CLUTCH NUMBERS ============ -->
+<section class="clutch-strip" aria-label="KITRUM on Clutch">
+  <div class="container">
+    <div class="clutch-stats">
+      <div class="clutch-stat"><b>5.0</b><span>Overall Clutch rating</span></div>
+      <div class="clutch-stat"><b>70+</b><span>Verified reviews</span></div>
+      <div class="clutch-stat"><b>4.8</b><span>Cost rating</span></div>
+      <div class="clutch-stat"><b>4.9</b><span>Willing to refer</span></div>
+      <div class="clutch-stat"><b>Premier</b><span>Verified on Clutch</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VERIFIED ON CLUTCH — testimonials ============ -->
+<section class="block" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Verified on Clutch</span>
+      <h2>Engineering expertise, rated by the clients who hired us</h2>
+      <p>We start with the system you already run: review it, name the risks, then take ownership of the result. These clients describe how that went.</p>
+    </div>
+    <div class="carousel-wrap reveal">
+      <div class="carousel-track" id="carousel">
+        <div class="carousel-card">
+          <div class="stars" aria-label="Rated 5.0 out of 5">★★★★★ <span class="rating">5.0</span></div>
+          <p class="carousel-quote">"What stood out was that they did not treat the work as simple code refactoring."</p>
+          <div class="carousel-src-row">
+            <div class="avatar-lg tone-a">LO</div>
+            <div class="carousel-src"><b>Lada O.</b><span>Delivery Manager, HireRush</span></div>
+          </div>
+          <span class="tag">Platform Architecture Audit · Online Marketplace</span>
+        </div>
+        <div class="carousel-card">
+          <div class="stars" aria-label="Rated 5.0 out of 5">★★★★★ <span class="rating">5.0</span></div>
+          <p class="carousel-quote">"They took on a messy, half-done codebase, cleaned it up, and even made it work better than expected."</p>
+          <div class="carousel-src-row">
+            <div class="avatar-lg tone-b">MS</div>
+            <div class="carousel-src"><b>Maryna Shuliak</b><span>CBDO, Acropolium</span></div>
+          </div>
+          <span class="tag">Custom Software Dev · Software Company</span>
+        </div>
+        <div class="carousel-card">
+          <div class="stars" aria-label="Rated 5.0 out of 5">★★★★★ <span class="rating">5.0</span></div>
+          <p class="carousel-quote">"Everything stayed on schedule, communication was clear, and when issues came up, they were handled quickly."</p>
+          <div class="carousel-src-row">
+            <div class="avatar-lg tone-c">AR</div>
+            <div class="carousel-src"><b>Alexander Ruban</b><span>CEO, Testerly</span></div>
+          </div>
+          <span class="tag">Custom Software Dev · Software Dev &amp; Testing</span>
+        </div>
+        <div class="carousel-card">
+          <div class="stars" aria-label="Rated 5.0 out of 5">★★★★★ <span class="rating">5.0</span></div>
+          <p class="carousel-quote">"The project management from KITRUM was prompt to answer with the best possible solution."</p>
+          <div class="carousel-src-row">
+            <div class="avatar-lg tone-d">RM</div>
+            <div class="carousel-src"><b>Raphael Motta</b><span>Embedded Software Team Lead, NeuralDSP</span></div>
+          </div>
+          <span class="tag">Custom Software Dev · Audio Processing SaaS</span>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="car-btn" id="carPrev" aria-label="Previous"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <div class="dots" id="carDots"><span class="dot active"></span><span class="dot"></span></div>
+        <button class="car-btn" id="carNext" aria-label="Next"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREEN 2a — dashboard, light bg ============ -->
+<section class="dash-showcase">
+  <div class="dash-wrap">
+    <div class="dashboard">
+      <div class="dash-topbar">
+        <div class="dash-brand"><span class="dot"></span>Kitrum Ops</div>
+      </div>
+      <div class="dash-body">
+        <div class="dash-main">
+          <h4>Overview</h4>
+          <div class="sub">Live-Product Engineering, at a glance.</div>
+          <div class="dash-stats">
+            <div class="dash-stat"><div class="label">Projects delivered</div><div class="value">200+</div></div>
+            <div class="dash-stat"><div class="label">Continuous delivery</div><div class="value">10+ yrs</div></div>
+            <div class="dash-stat"><div class="label">Senior / Lead engineers</div><div class="value">85%+</div></div>
+            <div class="dash-stat"><div class="label">Certified</div><div class="value">ISO 27001</div></div>
+          </div>
+          <div class="dash-progress-row">
+            <div class="top"><span>Legacy Modernization · FinTech</span><span>6 weeks</span></div>
+            <div class="dash-progress-track"><div class="dash-progress-fill" style="width:74%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREEN 2b — stats only, dark photo band ============ -->
+<section class="dash-band">
+  <div class="parallax-bg"></div>
+  <div class="container">
+    <div class="band-stats">
+      <div class="band-stat"><b>FT #77</b><span>Financial Times Fastest-Growing Companies</span></div>
+      <div class="band-stat"><b>9.8 NPS</b><span>Client satisfaction score</span></div>
+      <div class="band-stat"><b>90%</b><span>Annual engineering team retention</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES — icon + dashboard zigzag ============ -->
+<section class="block" id="service">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Services</span>
+      <h2>Named ownership, whatever the team size — that's how these four connect</h2>
+      <p>We stabilize, extend and scale live, business-critical systems without a big-bang rewrite.</p>
+    </div>
+
+    <div class="svc-row reveal">
+      <div class="svc-text">
+        <div class="svc-head">
+          <div class="svc-icon tone-a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+          <span class="svc-step">Step 01</span>
+        </div>
+        <h3>Legacy Modernization</h3>
+        <p>Refactor and evolve systems where velocity is slowing and debt is piling up, with no downtime your users notice.</p>
+        <a class="link" href="https://kitrum.com/services/legacy-modernization-services/" target="_blank" rel="noopener">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="svc-visual">
+        <div class="vh">
+          <div class="who"><span class="avatar tone-a">FT</span><div><div class="name">Fintech Payroll Platform</div><div class="meta">Series B · 140 employees</div></div></div>
+          <span class="status-dot"><i></i>Active</span>
+        </div>
+        <div class="tag-row"><span class="tag dark">Legacy Modernization</span><span class="tag">FinTech</span></div>
+        <div class="mini-stats">
+          <div class="mini-stat"><div class="l">Timeline</div><div class="v">6 weeks</div></div>
+          <div class="mini-stat"><div class="l">Downtime</div><div class="v">0 hrs</div></div>
+          <div class="mini-stat"><div class="l">Owner</div><div class="v">1 engineer</div></div>
+        </div>
+        <div class="dash-progress-row" style="padding:12px 14px;">
+          <div class="top" style="font-size:12px;"><span>Migration progress</span><span>74%</span></div>
+          <div class="dash-progress-track"><div class="dash-progress-fill" style="width:74%;"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-row reverse reveal">
+      <div class="svc-text">
+        <div class="svc-head">
+          <div class="svc-icon tone-b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></div>
+          <span class="svc-step">Step 02</span>
+        </div>
+        <h3>AI Code Handoff &amp; Stabilization</h3>
+        <p>Take ownership of an AI-built system once the v0 hits its ceiling. The goal is an outcome, not a cleanup.</p>
+        <a class="link" href="https://kitrum.com/services/ai-code-handoff-services/" target="_blank" rel="noopener">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="svc-visual">
+        <div class="vh">
+          <div class="who"><span class="avatar tone-b">AC</span><div><div class="name">Handoff Audit</div><div class="meta">AI-built v0 · production risk</div></div></div>
+          <span class="status-dot"><i></i>In review</span>
+        </div>
+        <div class="checklist">
+          <div class="row"><span class="ok"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M5 13l4 4L19 7"/></svg></span><span class="t">Architecture review</span><span class="p">Done</span></div>
+          <div class="row"><span class="ok"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M5 13l4 4L19 7"/></svg></span><span class="t">Security & data audit</span><span class="p">Done</span></div>
+          <div class="row"><span class="ok" style="background:var(--warn);"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M12 8v5M12 16h.01"/></svg></span><span class="t">Named engineer assigned</span><span class="p">In progress</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-row reveal">
+      <div class="svc-text">
+        <div class="svc-head">
+          <div class="svc-icon tone-d"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8M21 7v6M21 7h-6"/></svg></div>
+          <span class="svc-step">Step 03</span>
+        </div>
+        <h3>Product Enhancement</h3>
+        <p>Extend and scale a live product's architecture as usage, data, and complexity grow.</p>
+        <a class="link" href="https://kitrum.com/services/product-enhancement-services/" target="_blank" rel="noopener">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="svc-visual">
+        <div class="vh">
+          <div class="who"><span class="avatar tone-d">RM</span><div><div class="name">Roadmap Velocity</div><div class="meta">Q1-Q3, shipped features</div></div></div>
+          <span class="status-dot"><i></i>On track</span>
+        </div>
+        <div class="mini-stats">
+          <div class="mini-stat"><div class="l">Q1</div><div class="v">12 shipped</div></div>
+          <div class="mini-stat"><div class="l">Q2</div><div class="v">15 shipped</div></div>
+          <div class="mini-stat"><div class="l">Q3</div><div class="v">18 shipped</div></div>
+        </div>
+        <div class="dash-progress-row" style="padding:12px 14px;">
+          <div class="top" style="font-size:12px;"><span>Sprint capacity used</span><span>82%</span></div>
+          <div class="dash-progress-track"><div class="dash-progress-fill" style="width:82%;"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-row reverse reveal">
+      <div class="svc-text">
+        <div class="svc-head">
+          <div class="svc-icon tone-c"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <span class="svc-step">Step 04</span>
+        </div>
+        <h3>Staff Augmentation</h3>
+        <p>Senior engineers who plug into how your team already works: Scrum, Kanban, or hybrid.</p>
+        <a class="link" href="https://kitrum.com/services/staff-augmentation-services/" target="_blank" rel="noopener">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="svc-visual">
+        <div class="vh">
+          <div class="who"><span class="avatar tone-c">TR</span><div><div class="name">Team Roster</div><div class="meta">Embedded · your workflow</div></div></div>
+          <span class="status-dot"><i></i>Staffed</span>
+        </div>
+        <div class="tag-row"><span class="tag dark">Scrum</span><span class="tag">Kanban</span><span class="tag">Hybrid</span></div>
+        <div class="mini-stats">
+          <div class="mini-stat"><div class="l">Senior / Lead</div><div class="v">85%+</div></div>
+          <div class="mini-stat"><div class="l">Ramp-up</div><div class="v">&lt; 2 weeks</div></div>
+          <div class="mini-stat"><div class="l">Retention</div><div class="v">90%</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW WE WORK — dark feature bento ============ -->
+<section class="block why-block">
+  <div class="container">
+    <div class="section-head light">
+      <span class="kicker">How we work</span>
+      <h2>Four steps. The order carries the discipline</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 2a9 9 0 100 18 9 9 0 000-18zM11 6v5l3.5 2"/></svg></div>
+        <h4>01 · Discovery</h4>
+        <p>We review your architecture, constraints, and business goal before proposing anything.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/></svg></div>
+        <h4>02 · Named ownership</h4>
+        <p>One named owner is accountable for the outcome — the team scales to fit the scope, ownership never splits.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4M21 12v6a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h11"/></svg></div>
+        <h4>03 · Delivery</h4>
+        <p>Scrum, Kanban, or hybrid, matched to how your team already works.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0"/></svg></div>
+        <h4>04 · Flag drift early</h4>
+        <p>If the build stops serving the business goal, we say so, even if it costs us more work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OPENAI SELECT PARTNER ============ -->
+<!-- Copy to verify with the OpenAI partnership owner before publishing: no program details beyond the partner status -->
+<section class="block" id="openai" style="padding-bottom:0;">
+  <div class="container">
+    <div class="openai-card reveal">
+      <picture class="openai-visual"><source media="(min-width:561px) and (max-width:1024px)" srcset="openai-banner-tablet-1700.webp" width="1700" height="859"><img src="openai-partner-600.webp" srcset="openai-partner-600.webp 600w, openai-partner-900.webp 900w" sizes="(max-width:560px) calc(100vw - 96px), 300px" alt="KITRUM announcement: OpenAI Select Partner" width="600" height="658" loading="lazy" decoding="async"></picture>
+      <div>
+        <span class="tag">OpenAI Select Partner</span>
+        <h2>AI in production, owned by a named engineer</h2>
+        <p>KITRUM is an OpenAI Select Partner. When a product ships AI features or runs on AI-generated code, our engineers review the architecture, audit security and data access, and own the result once it is in production.</p>
+        <a class="btn btn-accent" href="#talk">Talk to an engineer <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASE STUDIES ============ -->
+<section class="block" id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Selected work</span>
+      <h2>Proof, not portfolio filler</h2>
+      <p>Selected engagements where we took over a live, revenue-generating system.</p>
+    </div>
+    <div class="case-grid">
+      <div class="case-card case-card--featured reveal">
+        <div class="case-media"><img src="case-1-1200.webp" alt="" width="1200" height="893" loading="lazy" decoding="async"></div>
+        <div class="case-body">
+          <span class="tag">Legacy Modernization · FinTech</span>
+          <h4>Fintech payroll platform modernization delivered in 6 weeks</h4>
+          <a class="link" href="https://kitrum.com/case-studies/payroll-platform-modernization-delivered-in-6-weeks/" target="_blank" rel="noopener">View case <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-media"><img src="case-2-1200.webp" alt="" width="1200" height="893" loading="lazy" decoding="async"></div>
+        <div class="case-body">
+          <span class="tag">Platform Recovery · Travel</span>
+          <h4>3PL freight platform recovery and launch in 8 weeks</h4>
+          <a class="link" href="https://kitrum.com/case-studies/3pl-freight-platform-recovery-and-launch-in-8-weeks/" target="_blank" rel="noopener">View case <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-media"><img src="case-3-1200.webp" alt="" width="1200" height="893" loading="lazy" decoding="async"></div>
+        <div class="case-body">
+          <span class="tag">Legacy Modernization · EdTech</span>
+          <h4>Global EdTech platform modernization</h4>
+          <a class="link" href="https://kitrum.com/case-studies/global-edtech-platform-modernization/" target="_blank" rel="noopener">View case <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="block" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">FAQ</span>
+      <h2>The questions that come up before the first call</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open reveal" onclick="this.classList.toggle('open')">
+        <div class="faq-q">Do you take over projects other agencies started?
+          <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Yes. We regularly take over systems other vendors started or abandoned. We start with a technical assessment before committing to a rebuild vs. a refactor.</div></div>
+      </div>
+      <div class="faq-item reveal" onclick="this.classList.toggle('open')">
+        <div class="faq-q">Can you stabilize an AI-generated codebase?
+          <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Yes. AI-Code Handoff & Stabilization is one of our core service lines. We audit it, take ownership of the outcome, and stabilize it before it becomes a production incident.</div></div>
+      </div>
+      <div class="faq-item reveal" onclick="this.classList.toggle('open')">
+        <div class="faq-q">How do you protect our code and data?
+          <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">KITRUM is ISO 27001:2022 certified and GDPR compliant, and AWS Certified engineers are available. The compliance setup is in place before the engagement starts, so your security review checks it instead of waiting for us to build it.</div></div>
+      </div>
+      <div class="faq-item reveal" onclick="this.classList.toggle('open')">
+        <div class="faq-q">How do you price an engagement?
+          <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Time &amp; Materials, Fixed, Monthly Run Rate, or Fixed without Benefits: the commercial model adapts to the engagement, not the other way around.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="block quote-block reveal">
+  <div class="container">
+    <blockquote class="quote-text" id="scrubQuote">"We're not tracking your tickets. We're tracking whether your business goal is being served."</blockquote>
+    <img class="quote-avatar" src="oleh.webp" alt="Oleh" width="56" height="56" loading="lazy" decoding="async">
+    <div class="quote-src"><b>Oleh</b> · Head of Delivery<br>14+ years, 100+ clients, 9.8 NPS</div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="block cta-band">
+  <div class="parallax-bg"></div>
+  <div class="container cta-inner">
+    <div>
+      <h2>Your next engineering decision doesn't have to be a guess</h2>
+      <p>One message. A named engineer reads it, not sales. No deck, no drip campaign.</p>
+    </div>
+    <div class="cta-form-card">
+      <h3>Talk to an engineer, not sales</h3>
+      <div class="sub">One reply, from someone who's actually looked at what you described.</div>
+      <form onsubmit="handleLeadSubmit(event);">
+        <input type="hidden" name="clutch_category" value="engineering">
+        <div class="cta-field"><label for="name">Name</label><input id="name" type="text" placeholder="Jane Novak" required></div>
+        <div class="cta-field"><label for="email">Work email</label><input id="email" type="email" placeholder="jane@company.com" required></div>
+        <div class="cta-field"><label for="company">Company</label><input id="company" type="text" placeholder="Company name" required></div>
+        <div class="cta-field"><label for="project">What are you working on?</label><textarea id="project" placeholder="A couple of sentences is enough."></textarea></div>
+        <button class="btn btn-dark" type="submit">Talk to an engineer</button>
+      </form>
+      <div class="cta-form-note">A named engineer reviews your message directly.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container footer-row">
+    <div>KITRUM: Live-Product Engineering for funded, 50-300-person product companies.</div>
+    <div class="footer-links">
+      <a href="https://kitrum.com/reviews/" target="_blank" rel="noopener">Clutch profile</a>
+      <a href="https://kitrum.com/privacy-and-terms/" target="_blank" rel="noopener">Privacy</a>
+      <a href="https://kitrum.com/contacts/" target="_blank" rel="noopener">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+  // typography: keep short words (1-3 letters: a, the, no, of, to... plus with/from/your/into) with the next word and the last two words of a line together,
+  // so no line ends on an article and no single word hangs on the last line
+  (function(){
+    var SHORT = /(^|[\s(\u00A0])([A-Za-z]{1,3}|with|from|your|into|&amp;|&)\s+/g;
+    var targets = document.querySelectorAll('h1, h2, h3, h4, .lede, .section-head p, .svc-text p, .why-card p, .openai-card p, .carousel-quote, .faq-q, .faq-a-inner, .cta-band p, .cta-form-card .sub, .quote-text');
+    targets.forEach(function(el){
+      var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+      var nodes = [], n;
+      while ((n = walker.nextNode())) { if (n.nodeValue.trim()) nodes.push(n); }
+      nodes.forEach(function(node){
+        var v = node.nodeValue, prev;
+        do { prev = v; v = v.replace(SHORT, function(m, before, word){ return before + word + '\u00A0'; }); } while (v !== prev);
+        node.nodeValue = v;
+      });
+      var last = nodes[nodes.length - 1];
+      // glue the last two words only while they stay short together, so a long pair can't stick out of a narrow box
+      if (last) last.nodeValue = last.nodeValue.replace(/(\S+)\s+(\S+)(\s*)$/, function(m, a, b, tail){ return (a.length + b.length <= 16) ? a + '\u00A0' + b + tail : m; });
+    });
+  })();
+
+  // lead form: same submission logic as the live clutch.kitrum.com build.
+  // Sends every field (including the hidden clutch_category) plus form_source and page_url (keeps UTM params) to the Zoho proxy.
+  (function(){
+    var LEAD_ENDPOINT = 'https://internal-proxy.kitrum.com/zoho/clutch-promo';
+    var FIELD_MAP = {qname:'contact_name', name:'contact_name', qemail:'contact_email', email:'contact_email', qcompany:'contact_company', company:'contact_company', qproject:'contact_project', project:'contact_project'};
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    var RESET_MS = 4000;
+    var MSG_OK = "Message sent successfully. We'll be in touch within one business day.";
+    var MSG_INVALID = 'Please fill in all fields with a valid work email.';
+    var MSG_FAIL = "Something went wrong and your message didn't send. Please try again.";
+    var originalNotes = new WeakMap();
+
+    function noteFor(form){
+      var note = form.nextElementSibling;
+      if (!note || !note.classList.contains('cta-form-note')) return null;
+      if (!originalNotes.has(note)) originalNotes.set(note, note.textContent);
+      return note;
+    }
+    function showNote(note, text, cls){
+      if (!note) return;
+      note.textContent = text;
+      note.classList.remove('success','error');
+      if (cls) note.classList.add(cls);
+      clearTimeout(note._resetTimer);
+      note._resetTimer = setTimeout(function(){
+        note.textContent = originalNotes.get(note);
+        note.classList.remove('success','error');
+      }, RESET_MS);
+    }
+    function collect(form){
+      var data = {};
+      form.querySelectorAll('input, textarea, select').forEach(function(f){
+        var key = FIELD_MAP[f.id] || f.name || f.id;
+        if (key) data[key] = f.value.trim();
+      });
+      data.form_source = form.closest('#talk') ? 'hero' : 'footer';
+      data.page_url = window.location.href;
+      return data;
+    }
+    function isValid(form){
+      var email = form.querySelector('input[type="email"]');
+      if (!email || !EMAIL_RE.test(email.value.trim())) return false;
+      return Array.prototype.every.call(form.querySelectorAll('[required]'), function(f){ return f.value.trim().length > 0; });
+    }
+    window.handleLeadSubmit = async function(e){
+      e.preventDefault();
+      var form = e.target;
+      var btn = form.querySelector('button[type="submit"]');
+      if (btn.disabled) return;
+      var note = noteFor(form);
+      if (!isValid(form)){ showNote(note, MSG_INVALID, 'error'); return; }
+      var label = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Waiting...';
+      try {
+        var res = await fetch(LEAD_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(collect(form))});
+        if (!res.ok) throw new Error('Lead endpoint responded ' + res.status);
+        form.reset();
+        showNote(note, MSG_OK, 'success');
+      } catch(err){
+        console.error('[lead form] Submission failed.', err);
+        showNote(note, MSG_FAIL, 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = label;
+      }
+    };
+  })();
+
+  // scrubbing text reveal on the quote (matches v1 behavior)
+  (function(){
+    var q = document.getElementById('scrubQuote');
+    q.innerHTML = q.textContent.trim().split(' ').map(function(w){return '<span class="word">'+w+'</span>';}).join(' ');
+    var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // GSAP loads with "defer", so it is ready by DOMContentLoaded (it no longer blocks the first paint)
+    document.addEventListener('DOMContentLoaded', function(){
+      if (window.gsap && window.ScrollTrigger && !prefersReducedMotion){
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.fromTo(q.querySelectorAll('.word'), {opacity:.12}, {
+          opacity:1, stagger:.06, ease:'none',
+          scrollTrigger:{trigger:q, start:'top 80%', end:'bottom 50%', scrub:true}
+        });
+      } else {
+        q.querySelectorAll('.word').forEach(function(w){ w.style.opacity = 1; });
+      }
+    });
+  })();
+
+  // background parallax: image moves opposite to scroll, clamped so edges never show
+  (function(){
+    var layers = Array.prototype.map.call(document.querySelectorAll('.parallax-bg'), function(bg){
+      return {bg: bg, section: bg.parentElement};
+    });
+    if (!layers.length) return;
+    var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReducedMotion) return;
+    var ticking = false;
+    function update(){
+      var vh = window.innerHeight;
+      layers.forEach(function(layer){
+        var rect = layer.section.getBoundingClientRect();
+        var progress = (rect.top + rect.height / 2 - vh / 2) / (vh / 2 + rect.height / 2);
+        var posY = 50 + Math.max(-1, Math.min(1, -progress)) * 14;
+        layer.bg.style.backgroundPosition = 'center ' + posY.toFixed(1) + '%';
+      });
+      ticking = false;
+    }
+    function onScroll(){
+      if (!ticking){ requestAnimationFrame(update); ticking = true; }
+    }
+    window.addEventListener('scroll', onScroll, {passive: true});
+    window.addEventListener('resize', onScroll);
+    update();
+  })();
+
+  // reveal-on-scroll: simple opacity fade for content blocks
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if (!els.length) return;
+    var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReducedMotion || !window.IntersectionObserver){
+      els.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        entry.target.classList.toggle('in', entry.isIntersecting);
+      });
+    }, {threshold: 0.15, rootMargin: '0px 0px -60px 0px'});
+    els.forEach(function(el){ observer.observe(el); });
+  })();
+
+  // badge marquee: add a second, identical badge list for the seamless mobile loop
+  // (hidden on desktop/tablet and from screen readers)
+  (function(){
+    var list = document.querySelector('.badge-grid');
+    if (!list) return;
+    var copy = list.cloneNode(true);
+    copy.classList.add('is-clone');
+    copy.removeAttribute('aria-label');
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('img').forEach(function(img){ img.alt = ''; });
+    copy.querySelectorAll('a').forEach(function(a){ a.tabIndex = -1; });
+    var marquee = list.parentNode;
+    var track = document.createElement('div');
+    track.className = 'badge-track';
+    marquee.insertBefore(track, list);
+    track.appendChild(list);
+    track.appendChild(copy);
+    var mobile = window.matchMedia('(max-width:760px)');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var SECONDS_PER_LOOP = 14, pos = 0, last = null, loop = 0;
+    // distance from the first original badge to the first copied badge = one full list incl. its 10px gap
+    function measure(){ loop = copy.firstElementChild.getBoundingClientRect().left - list.firstElementChild.getBoundingClientRect().left; }
+    function frame(t){
+      if (mobile.matches && !reduce.matches && loop > 0){
+        if (last !== null) pos += (t - last) / 1000 * (loop / SECONDS_PER_LOOP);
+        if (pos >= loop) pos -= loop;
+        marquee.scrollLeft = pos;
+      }
+      last = t;
+      requestAnimationFrame(frame);
+    }
+    measure();
+    window.addEventListener('resize', measure);
+    requestAnimationFrame(frame);
+  })();
+
+  // count-up numbers when a block scrolls into view: dashboard (plus its progress line), Clutch numbers, dark stats band.
+  // Handles prefixes and decimals: "FT #77", "9.8 NPS", "5.0", "70+". Non-numeric values ("ISO 27001", "Premier") stay as they are.
+  (function(){
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !window.IntersectionObserver) return;
+    function setup(root, valueSelector){
+      if (!root) return;
+      var fills = root.querySelectorAll('.dash-progress-fill');
+      var counters = [];
+      root.querySelectorAll(valueSelector).forEach(function(el){
+        var text = el.textContent.trim();
+        var m = text.match(/^([^\d]*?)(\d+(?:\.\d+)?)([^\d].*)?$/);
+        if (!m || /^ISO/.test(text)) return;
+        var decimals = (m[2].split('.')[1] || '').length;
+        counters.push({el: el, prefix: m[1], to: parseFloat(m[2]), decimals: decimals, suffix: m[3] || '', text: el.textContent});
+      });
+      fills.forEach(function(f){ f.dataset.width = f.style.width; f.style.width = '0%'; });
+      counters.forEach(function(c){ c.el.textContent = c.prefix + (0).toFixed(c.decimals) + c.suffix; });
+      function run(){
+        fills.forEach(function(f){ f.style.width = f.dataset.width; });
+        var start = null, duration = 1600;
+        function frame(t){
+          if (start === null) start = t;
+          var p = Math.min(1, (t - start) / duration);
+          var eased = 1 - Math.pow(1 - p, 3);
+          counters.forEach(function(c){
+            c.el.textContent = p < 1 ? c.prefix + (c.to * eased).toFixed(c.decimals) + c.suffix : c.text;
+          });
+          if (p < 1) requestAnimationFrame(frame);
+        }
+        requestAnimationFrame(frame);
+      }
+      var io = new IntersectionObserver(function(entries){
+        if (entries[0].isIntersecting){ io.disconnect(); run(); }
+      }, {threshold: 0.35});
+      io.observe(root);
+    }
+    setup(document.querySelector('.dashboard'), '.dash-stat .value');
+    setup(document.querySelector('.clutch-stats'), '.clutch-stat b');
+    setup(document.querySelector('.band-stats'), '.band-stat b');
+  })();
+
+  // service visuals: on desktop (text and card side by side) every card is as tall as the tallest one.
+  // On tablet/phone the cards stack under their text, so they keep their natural height.
+  (function(){
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.svc-visual'));
+    if (cards.length < 2) return;
+    var desktop = window.matchMedia('(min-width:961px)');
+    function equalize(){
+      cards.forEach(function(c){ c.style.minHeight = ''; });
+      if (!desktop.matches) return;
+      var h = Math.max.apply(null, cards.map(function(c){ return c.getBoundingClientRect().height; }));
+      cards.forEach(function(c){ c.style.minHeight = h + 'px'; });
+    }
+    equalize();
+    window.addEventListener('resize', equalize);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalize);
+  })();
+
+  // mobile nav toggle
+  (function(){
+    var toggle = document.getElementById('navToggle');
+    var menu = document.getElementById('mobileMenu');
+    function close(){ toggle.classList.remove('open'); menu.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+    toggle.addEventListener('click', function(){
+      var isOpen = menu.classList.toggle('open');
+      toggle.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', close); });
+  })();
+
+  // FAQ accordion
+  // (inline onclick handles toggling; no extra JS needed)
+
+  // testimonial carousel: pages follow how many cards fit (2 on desktop/tablet, 1 on phones),
+  // dots are rebuilt to match, and swiping keeps the active dot in sync
+  (function(){
+    var track = document.getElementById('carousel');
+    var cards = track.querySelectorAll('.carousel-card');
+    var dotsWrap = document.getElementById('carDots');
+    var perPage = 2, pageCount = 1, current = 0, dots = [];
+    function gap(){ return parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 20; }
+    function cardStep(){ return cards[0].getBoundingClientRect().width + gap(); }
+    function layout(){
+      perPage = Math.max(1, Math.round((track.clientWidth + gap()) / cardStep()));
+      pageCount = Math.ceil(cards.length / perPage);
+      dotsWrap.innerHTML = '';
+      dots = [];
+      for (var i = 0; i < pageCount; i++){
+        var d = document.createElement('span');
+        d.className = 'dot';
+        d.addEventListener('click', (function(idx){ return function(){ goTo(idx); }; })(i));
+        dotsWrap.appendChild(d);
+        dots.push(d);
+      }
+      current = Math.min(current, pageCount - 1);
+      mark(current);
+    }
+    function mark(idx){ dots.forEach(function(d, i){ d.classList.toggle('active', i === idx); }); }
+    function goTo(idx){
+      idx = Math.max(0, Math.min(idx, pageCount - 1));
+      current = idx;
+      track.scrollTo({left: idx * perPage * cardStep(), behavior:'smooth'});
+      mark(idx);
+    }
+    document.getElementById('carPrev').addEventListener('click', function(){ goTo(current - 1); });
+    document.getElementById('carNext').addEventListener('click', function(){ goTo(current + 1); });
+    var t;
+    track.addEventListener('scroll', function(){
+      clearTimeout(t);
+      t = setTimeout(function(){
+        current = Math.min(pageCount - 1, Math.round(track.scrollLeft / (perPage * cardStep())));
+        mark(current);
+      }, 80);
+    }, {passive: true});
+    window.addEventListener('resize', layout);
+    layout();
+  })();
+</script>
+</body>
+</html>

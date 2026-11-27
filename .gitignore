@@ -1,1 +1,5 @@
 .DS_Store
+design-sources/
+.claude/
+.impeccable/
+*.mp4
