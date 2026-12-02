@@ -134,6 +134,7 @@ main{overflow-x:hidden;}
   display:inline-flex;align-items:center;gap:8px;background:transparent;color:#000;
   border:1px solid rgba(0,0,0,.4);border-radius:9999px;padding:8px 16px 8px 8px;font-size:12.5px;font-weight:600;margin-bottom:28px;
 }
+.eyebrow-pill.is-label{padding:8px 16px;}   /* category label without the NEW badge */
 .eyebrow-pill .badge-new{background:var(--accent);color:#000;border-radius:9999px;padding:3px 9px;font-size:11px;letter-spacing:.04em;}
 .hero h1{font-size:clamp(2.2rem, 1rem + 2.4vw, 3.2rem);line-height:1.12;max-width:14ch;margin:0 0 24px;}
 .hero .lede{font-size:17px;color:var(--muted);max-width:46ch;margin:0 0 36px;}
@@ -336,7 +337,7 @@ section.block{padding:var(--section-gap) 0;}
 .faq-item.open .faq-chev svg{transform:rotate(180deg);}
 .faq-a{max-height:0;overflow:hidden;font-size:14.5px;color:var(--muted);line-height:1.6;transition:max-height .3s ease;}
 .faq-a-inner{padding-top:14px;max-width:65ch;}
-.faq-item.open .faq-a{max-height:200px;}
+.faq-item.open .faq-a{max-height:600px;}   /* room for longer answers on narrow phones */
 
 /* ===== FINAL CTA ===== */
 .cta-band{position:relative;overflow:hidden;color:#fff;background:var(--dark);}
@@ -499,7 +500,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="hero">
   <div class="container hero-split">
     <div>
-      <span class="eyebrow-pill"><span class="badge-new">NEW</span> Live-Product Engineering</span>
+      <span class="eyebrow-pill is-label">Top Engineering Firms on Clutch</span>
       <h1>Engineering for live products where mistakes are expensive</h1>
       <p class="lede">We review architecture, run migrations and take over AI-built codebases for funded product companies with real users and revenue. One named engineer owns the result.</p>
       <!-- Badge files are placeholders: replace the SVGs in /badges with the designer's files, keep the same names and alt text -->
@@ -676,31 +677,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="svc-row reverse reveal">
       <div class="svc-text">
         <div class="svc-head">
-          <div class="svc-icon tone-b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></div>
-          <span class="svc-step">Step 02</span>
-        </div>
-        <h3>AI Code Handoff &amp; Stabilization</h3>
-        <p>Take ownership of an AI-built system once the v0 hits its ceiling. The goal is an outcome, not a cleanup.</p>
-        <a class="link" href="https://kitrum.com/services/ai-code-handoff-services/" target="_blank" rel="noopener">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <div class="svc-visual">
-        <div class="vh">
-          <div class="who"><span class="avatar tone-b">AC</span><div><div class="name">Handoff Audit</div><div class="meta">AI-built v0 · production risk</div></div></div>
-          <span class="status-dot"><i></i>In review</span>
-        </div>
-        <div class="checklist">
-          <div class="row"><span class="ok"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M5 13l4 4L19 7"/></svg></span><span class="t">Architecture review</span><span class="p">Done</span></div>
-          <div class="row"><span class="ok"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M5 13l4 4L19 7"/></svg></span><span class="t">Security & data audit</span><span class="p">Done</span></div>
-          <div class="row"><span class="ok" style="background:var(--warn);"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M12 8v5M12 16h.01"/></svg></span><span class="t">Named engineer assigned</span><span class="p">In progress</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="svc-row reveal">
-      <div class="svc-text">
-        <div class="svc-head">
           <div class="svc-icon tone-d"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8M21 7v6M21 7h-6"/></svg></div>
-          <span class="svc-step">Step 03</span>
+          <span class="svc-step">Step 02</span>
         </div>
         <h3>Product Enhancement</h3>
         <p>Extend and scale a live product's architecture as usage, data, and complexity grow.</p>
@@ -719,6 +697,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="dash-progress-row" style="padding:12px 14px;">
           <div class="top" style="font-size:12px;"><span>Sprint capacity used</span><span>82%</span></div>
           <div class="dash-progress-track"><div class="dash-progress-fill" style="width:82%;"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-row reveal">
+      <div class="svc-text">
+        <div class="svc-head">
+          <div class="svc-icon tone-b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></div>
+          <span class="svc-step">Step 03</span>
+        </div>
+        <h3>AI Code Handoff &amp; Stabilization</h3>
+        <p>Take ownership of an AI-built system once the v0 hits its ceiling. The goal is an outcome, not a cleanup.</p>
+        <a class="link" href="https://kitrum.com/services/ai-code-handoff-services/" target="_blank" rel="noopener">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="svc-visual">
+        <div class="vh">
+          <div class="who"><span class="avatar tone-b">AC</span><div><div class="name">Handoff Audit</div><div class="meta">AI-built v0 · production risk</div></div></div>
+          <span class="status-dot"><i></i>In review</span>
+        </div>
+        <div class="checklist">
+          <div class="row"><span class="ok"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M5 13l4 4L19 7"/></svg></span><span class="t">Architecture review</span><span class="p">Done</span></div>
+          <div class="row"><span class="ok"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M5 13l4 4L19 7"/></svg></span><span class="t">Security & data audit</span><span class="p">Done</span></div>
+          <div class="row"><span class="ok" style="background:var(--warn);"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5"><path d="M12 8v5M12 16h.01"/></svg></span><span class="t">Named engineer assigned</span><span class="p">In progress</span></div>
         </div>
       </div>
     </div>
