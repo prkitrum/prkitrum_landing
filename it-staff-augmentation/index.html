@@ -1019,6 +1019,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       if (!email || !EMAIL_RE.test(email.value.trim())) return false;
       return Array.prototype.every.call(form.querySelectorAll('[required]'), function(f){ return f.value.trim().length > 0; });
     }
+    // Analytics: after a lead is accepted, send a "lead_submit" event straight to GA4 through the Google tag
+    // that GTM already loads (no extra GTM tag needed). Only the category and form position are sent, no personal data.
+    // Don't also add a GTM tag on this event, or each lead is counted twice.
+    var GA4_ID = 'G-HHZJVLG94W';
+    function trackLead(data){
+      try {
+        if (typeof window.gtag !== 'function') return;
+        window.gtag('event', 'lead_submit', {
+          send_to: GA4_ID,
+          clutch_category: data.clutch_category || 'none',
+          form_source: data.form_source
+        });
+      } catch (err) { /* analytics must never break the form */ }
+    }
     window.handleLeadSubmit = async function(e){
       e.preventDefault();
       var form = e.target;
@@ -1030,8 +1044,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       btn.disabled = true;
       btn.textContent = 'Waiting...';
       try {
-        var res = await fetch(LEAD_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(collect(form))});
+        var data = collect(form);
+        var res = await fetch(LEAD_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data)});
         if (!res.ok) throw new Error('Lead endpoint responded ' + res.status);
+        trackLead(data);
         form.reset();
         showNote(note, MSG_OK, 'success');
       } catch(err){
