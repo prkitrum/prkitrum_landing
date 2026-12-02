@@ -4,6 +4,8 @@
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KM7R4X2"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" href="fonts/SuisseIntl-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <title>Kitrum | Your product is live. The next decision can't be a guess.</title>
 <meta name="description" content="Kitrum takes over architecture, migrations, and AI-built codebases for funded product companies whose users and revenue are already real. 200+ projects delivered, zero big-bang rewrites.">
 <link rel="canonical" href="https://kitrum.com/">
@@ -40,7 +42,7 @@
    ============================================================ */
 @font-face{
   font-family:'Suisse Intl Book';
-  src:url('fonts/SuisseIntl-Book.otf') format('opentype');
+  src:url('fonts/SuisseIntl-Book.woff2') format('woff2'), url('fonts/SuisseIntl-Book.otf') format('opentype');
   font-weight:400;
   font-style:normal;
   font-display:swap;
@@ -101,19 +103,18 @@ main{overflow-x:hidden;}
 }
 .nav-logo{display:flex;align-items:center;}
 .nav-logo img{display:block;height:20px;width:auto;}
+.nav-logo .logo-mark,.nav-logo .logo-word{display:none;}
 .nav-links{display:flex;gap:26px;font-size:13.5px;font-weight:500;color:rgba(255,255,255,.68);}
 .nav-links a:hover{color:#fff;}
 .nav-cta{background:#fff;color:var(--ink);border-radius:9999px;padding:10px 18px;font-size:13.5px;font-weight:700;transition:background-color .3s ease;}
 .nav-cta:hover{background:var(--accent);color:var(--ink);}
-.nav-toggle{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:6px;}
+.nav-toggle{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:6px;border-radius:8px;}
+.nav-toggle:focus:not(:focus-visible){outline:none;}
+.nav-toggle:focus-visible{outline:2px solid #fff;outline-offset:2px;}
 .nav-toggle .icon-close{display:none;}
 .nav-toggle.open .icon-menu{display:none;}
 .nav-toggle.open .icon-close{display:block;}
-.mobile-menu{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;background:#fff;border-radius:20px;padding:10px;box-shadow:0 20px 50px rgba(23,19,16,.2);}
-.mobile-menu.open{display:flex;flex-direction:column;gap:2px;}
-.mobile-menu a{padding:12px 14px;font-size:14px;font-weight:600;color:var(--ink);border-radius:10px;}
-.mobile-menu a:hover{background:var(--cream);}
-.mobile-menu a.btn{margin-top:6px;justify-content:center;color:#fff;border-radius:9999px;}
+.mobile-menu{display:none;}   /* phone/tablet menu: see the max-width:960px block */
 
 /* ===== HERO ===== */
 .hero{
@@ -142,7 +143,7 @@ main{overflow-x:hidden;}
 
 /* ===== STATS BAND — dark photo bg, 120px top/bottom, numbers only ===== */
 .dash-band{position:relative;overflow:hidden;color:#fff;padding:120px 0;background:var(--dark);}
-.dash-band .parallax-bg{background-image:url('bg-img.jpg');}
+.dash-band .parallax-bg{background-image:url('bg-img.webp');}
 .dash-band .container{position:relative;z-index:1;}
 .parallax-bg{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;background-position:center 50%;z-index:0;}
 .band-stats{display:grid;grid-template-columns:repeat(3,1fr);}
@@ -261,32 +262,47 @@ section.block{padding:var(--section-gap) 0;}
 .avatar-lg.tone-b{background:#e3ddfb;color:#5b3fd9;}
 .avatar-lg.tone-c{background:#dcf3e3;color:#1a9c5e;}
 .avatar-lg.tone-d{background:#dcecfb;color:#1e6fb8;}
+.carousel-card{display:flex;flex-direction:column;min-width:0;}          /* never wider than its slot */
+.carousel-track{align-items:stretch;}                                     /* all cards as tall as the tallest */
+.carousel-card > .tag{align-self:flex-start;margin-top:auto;}             /* tags sit on the bottom edge */
+.carousel-src-row{margin-bottom:20px;}
 .carousel-quote{font-size:17px;line-height:1.5;color:var(--ink);margin:0 0 24px;font-weight:500;}
 .carousel-src b{display:block;font-size:14px;}
-.carousel-src span{font-size:12.5px;color:var(--muted);}
+.carousel-src span{display:block;font-size:12.5px;line-height:1.2;color:var(--muted);margin-top:4px;}
 .carousel-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:28px;}
-.car-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background-color .2s;}
-.car-btn:hover{background:var(--cream);}
+.car-btn{-webkit-appearance:none;appearance:none;padding:0;color:var(--ink);width:38px;height:38px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background-color .2s;}
+@media (hover:hover){ .car-btn:hover{background:var(--card);} }   /* no fill by default, white on hover */
 .dots{display:flex;gap:7px;}
 .dot{width:6px;height:6px;border-radius:50%;background:var(--border);cursor:pointer;}
 .dot.active{background:var(--ink);}
 @media (max-width:760px){
   .carousel-card{flex:0 0 100%;}
 }
+@media (min-width:561px) and (max-width:1024px){
+  .carousel-card{padding:28px 24px;}
+  .carousel-card > .tag{font-size:10.5px;padding:5px 10px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;}
+}
+@media (max-width:560px){
+  .carousel-card{padding:28px 22px;}
+}
 
 /* ===== FAQ ===== */
 .faq-list{max-width:100%;}
 .faq-item{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px;margin-bottom:10px;cursor:pointer;}
 .faq-q{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:16px;font-weight:600;color:var(--ink);}
-.faq-chev svg{transition:transform .3s ease;}
+.faq-chev svg{display:block;transition:transform .45s cubic-bezier(.16,1,.3,1);}
 .faq-item.open .faq-chev svg{transform:rotate(180deg);}
-.faq-a{max-height:0;overflow:hidden;font-size:14.5px;color:var(--muted);line-height:1.6;transition:max-height .3s ease;}
-.faq-a-inner{padding-top:14px;max-width:65ch;}
-.faq-item.open .faq-a{max-height:200px;}
+/* smooth open/close: the answer row animates from 0 to its real height */
+.faq-a{display:grid;grid-template-rows:0fr;font-size:14.5px;color:var(--muted);line-height:1.6;transition:grid-template-rows .45s cubic-bezier(.16,1,.3,1);}
+.faq-a-inner{overflow:hidden;min-height:0;max-width:65ch;opacity:0;transform:translateY(-6px);transition:opacity .3s ease, transform .45s cubic-bezier(.16,1,.3,1);}
+.faq-a-inner::before{content:"";display:block;height:14px;}
+.faq-item.open .faq-a{grid-template-rows:1fr;}
+.faq-item.open .faq-a-inner{opacity:1;transform:none;}
+.faq-q:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:6px;}
 
 /* ===== FINAL CTA ===== */
 .cta-band{position:relative;overflow:hidden;color:#fff;background:var(--dark);}
-.cta-band .parallax-bg{background-image:url('bg-img.jpg');}
+.cta-band .parallax-bg{background-image:url('bg-img.webp');}
 .cta-band .container{position:relative;z-index:1;}
 .cta-inner{display:grid;grid-template-columns:1fr .85fr;gap:64px;align-items:center;}
 .cta-band h2{color:#fff;font-size:clamp(1.9rem,1rem + 2vw,2.6rem);line-height:1.2;margin:0 0 16px;max-width:16ch;}
@@ -324,7 +340,22 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:48px 0;font-si
 .footer-links a:hover{color:#fff;}
 
 @media (max-width:960px){
-  .nav-pill{width:100%;justify-content:space-between;}
+  .nav-pill{width:100%;justify-content:space-between;flex-wrap:wrap;row-gap:0;border-radius:26px;transition:border-radius .45s cubic-bezier(.16,1,.3,1);}
+  .nav-pill.menu-open{border-radius:24px;}
+  /* phones/tablets: logo mark on the left, KITRUM wordmark centred in the bar, burger on the right */
+  .nav-logo .logo-full{display:none;}
+  .nav-logo .logo-mark{display:block;height:22px;}
+  .nav-logo .logo-word{display:block;position:absolute;left:50%;top:26px;height:12px;transform:translate(-50%,-50%);}
+  /* the menu grows out of the dark pill itself: its row animates from 0 to full height */
+  .mobile-menu{display:grid;flex-basis:100%;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.16,1,.3,1);}
+  .mobile-menu.open{grid-template-rows:1fr;}
+  .mobile-menu-inner{min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:2px;opacity:0;transform:translateY(-6px);transition:opacity .3s ease, transform .45s cubic-bezier(.16,1,.3,1);}
+  .mobile-menu-inner::before{content:"";flex:none;height:28px;}   /* clear gap between the bar and the links */
+  .mobile-menu.open .mobile-menu-inner{opacity:1;transform:none;}
+  .mobile-menu a{padding:12px 0;font-size:15px;font-weight:600;color:rgba(255,255,255,.85);border-radius:12px;transition:background-color .25s ease,color .25s ease,padding .3s cubic-bezier(.16,1,.3,1);}
+  .mobile-menu a:not(.btn):hover{background:rgba(255,255,255,.08);color:#fff;padding-left:18px;}   /* text slides right inside the highlight on hover */
+  .mobile-menu a.btn{margin:24px 0 8px;background:#fff;color:var(--ink);justify-content:center;border-radius:9999px;}
+  .mobile-menu a.btn:hover{background:var(--accent);color:var(--ink);}
   .nav-links{display:none;}
   .nav-toggle{display:flex;}
   .nav-cta{display:none;}
@@ -357,7 +388,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:48px 0;font-si
 }
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto;}
-  .btn,.case-card,.why-card,.case-media img{transition:none;}
+  .btn,.case-card,.why-card,.case-media img,.faq-a,.faq-a-inner,.faq-chev svg,.nav-pill,.mobile-menu,.mobile-menu-inner{transition:none;}
 }
 </style>
 </head>
@@ -370,7 +401,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ============ NAV ============ -->
 <div class="nav-wrap">
   <nav class="nav-pill" style="position:relative;">
-    <a class="nav-logo" href="#"><img src="header-logo.svg" alt="Kitrum" height="20"></a>
+    <a class="nav-logo" href="#"><img class="logo-full" src="header-logo.svg" alt="Kitrum" width="75" height="20"><img class="logo-mark" src="header-logo-mark.svg" alt="Kitrum" width="22" height="22"><img class="logo-word" src="header-logo-word.svg" alt="" width="58" height="12"></a>
     <div class="nav-links">
       <a href="#service">Services</a>
       <a href="#work">Cases</a>
@@ -383,11 +414,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#service">Services</a>
-      <a href="#work">Cases</a>
-      <a href="#faq">FAQ</a>
-      <a href="https://kitrum.com/" target="_blank" rel="noopener">Go to website</a>
-      <a class="btn btn-dark" href="#talk">Talk to an engineer</a>
+      <div class="mobile-menu-inner">
+        <a href="#service">Services</a>
+        <a href="#work">Cases</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://kitrum.com/" target="_blank" rel="noopener">Go to website</a>
+        <a class="btn" href="#talk">Talk to an engineer</a>
+      </div>
     </div>
   </nav>
 </div>
@@ -608,7 +641,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="case-grid">
       <div class="case-card case-card--featured reveal">
-        <div class="case-media"><img src="case-1.webp" alt=""></div>
+        <div class="case-media"><img src="case-1-1200.webp" alt="" width="1200" height="893" loading="lazy" decoding="async"></div>
         <div class="case-body">
           <span class="tag">Legacy Modernization · FinTech</span>
           <h4>Fintech payroll platform modernization delivered in 6 weeks</h4>
@@ -616,7 +649,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
       <div class="case-card reveal">
-        <div class="case-media"><img src="case-2.webp" alt=""></div>
+        <div class="case-media"><img src="case-2-1200.webp" alt="" width="1200" height="893" loading="lazy" decoding="async"></div>
         <div class="case-body">
           <span class="tag">Platform Recovery · Travel</span>
           <h4>3PL freight platform recovery and launch in 8 weeks</h4>
@@ -624,7 +657,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
       <div class="case-card reveal">
-        <div class="case-media"><img src="case-3.webp" alt=""></div>
+        <div class="case-media"><img src="case-3-1200.webp" alt="" width="1200" height="893" loading="lazy" decoding="async"></div>
         <div class="case-body">
           <span class="tag">Legacy Modernization · EdTech</span>
           <h4>Global EdTech platform modernization</h4>
@@ -651,7 +684,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="avatar-lg tone-a">AC</div>
             <div class="carousel-src"><b>Anna Cherniavska</b><span>Account Manager IT, Chudovo</span></div>
           </div>
-          <span class="tag" style="margin-top:16px;display:inline-block;">Legacy Modernization · FinTech</span>
+          <span class="tag">Legacy Modernization · FinTech</span>
         </div>
         <div class="carousel-card">
           <div class="stars">★★★★★</div>
@@ -660,7 +693,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="avatar-lg tone-b">AR</div>
             <div class="carousel-src"><b>Alexander Ruban</b><span>CEO, Testerly</span></div>
           </div>
-          <span class="tag" style="margin-top:16px;display:inline-block;">AI-Code Handoff · Software Testing</span>
+          <span class="tag">AI-Code Handoff · Software Testing</span>
         </div>
         <div class="carousel-card">
           <div class="stars">★★★★★</div>
@@ -669,7 +702,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="avatar-lg tone-c">AG</div>
             <div class="carousel-src"><b>Anna Gerish</b><span>Founder, JayDevs</span></div>
           </div>
-          <span class="tag" style="margin-top:16px;display:inline-block;">IT Staff Augmentation · FinTech</span>
+          <span class="tag">IT Staff Augmentation · FinTech</span>
         </div>
         <div class="carousel-card">
           <div class="stars">★★★★★</div>
@@ -678,7 +711,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="avatar-lg tone-d">RM</div>
             <div class="carousel-src"><b>Raphael Motta</b><span>Embedded Software Team Lead, NeuralDSP</span></div>
           </div>
-          <span class="tag" style="margin-top:16px;display:inline-block;">Staff Augmentation · Audio Tech</span>
+          <span class="tag">Staff Augmentation · Audio Tech</span>
         </div>
       </div>
       <div class="carousel-controls">
@@ -698,25 +731,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2>The questions that come up before the first call</h2>
     </div>
     <div class="faq-list">
-      <div class="faq-item open reveal" onclick="this.classList.toggle('open')">
+      <div class="faq-item open reveal">
         <div class="faq-q">Do you take over projects other agencies started?
           <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
         </div>
         <div class="faq-a"><div class="faq-a-inner">Yes. We regularly take over systems other vendors started or abandoned. We start with a technical assessment before committing to a rebuild vs. a refactor.</div></div>
       </div>
-      <div class="faq-item reveal" onclick="this.classList.toggle('open')">
+      <div class="faq-item reveal">
         <div class="faq-q">Can you stabilize an AI-generated codebase?
           <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
         </div>
         <div class="faq-a"><div class="faq-a-inner">Yes. AI-Code Handoff & Stabilization is one of our core service lines. We audit it, take ownership of the outcome, and stabilize it before it becomes a production incident.</div></div>
       </div>
-      <div class="faq-item reveal" onclick="this.classList.toggle('open')">
+      <div class="faq-item reveal">
         <div class="faq-q">What company size do you work best with?
           <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
         </div>
         <div class="faq-a"><div class="faq-a-inner">Mostly funded, Series B+ product companies, roughly 50 to 300 people, with a live, business-critical system where a bad call is expensive.</div></div>
       </div>
-      <div class="faq-item reveal" onclick="this.classList.toggle('open')">
+      <div class="faq-item reveal">
         <div class="faq-q">How do you price an engagement?
           <span class="faq-chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg></span>
         </div>
@@ -730,7 +763,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="block quote-block reveal">
   <div class="container">
     <blockquote class="quote-text" id="scrubQuote">"We're not tracking your tickets. We're tracking whether your business goal is being served."</blockquote>
-    <img class="quote-avatar" src="Oleh.png" alt="Oleh">
+    <img class="quote-avatar" src="oleh.webp" alt="Oleh" width="56" height="56" loading="lazy" decoding="async">
     <div class="quote-src"><b>Oleh</b> · Head of Delivery<br>14+ years, 100+ clients, 9.8 NPS</div>
   </div>
 </section>
@@ -770,8 +803,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script>
   // lead form submit: waiting state -> reset + inline success/error note
   function handleLeadSubmit(e){
@@ -828,15 +861,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     var q = document.getElementById('scrubQuote');
     q.innerHTML = q.textContent.trim().split(' ').map(function(w){return '<span class="word">'+w+'</span>';}).join(' ');
     var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (window.gsap && window.ScrollTrigger && !prefersReducedMotion){
-      gsap.registerPlugin(ScrollTrigger);
-      gsap.fromTo(q.querySelectorAll('.word'), {opacity:.12}, {
-        opacity:1, stagger:.06, ease:'none',
-        scrollTrigger:{trigger:q, start:'top 80%', end:'bottom 50%', scrub:true}
-      });
-    } else {
-      q.querySelectorAll('.word').forEach(function(w){ w.style.opacity = 1; });
-    }
+    // GSAP loads with "defer", so it is ready by DOMContentLoaded (it no longer blocks the first paint)
+    document.addEventListener('DOMContentLoaded', function(){
+      if (window.gsap && window.ScrollTrigger && !prefersReducedMotion){
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.fromTo(q.querySelectorAll('.word'), {opacity:.12}, {
+          opacity:1, stagger:.06, ease:'none',
+          scrollTrigger:{trigger:q, start:'top 80%', end:'bottom 50%', scrub:true}
+        });
+      } else {
+        q.querySelectorAll('.word').forEach(function(w){ w.style.opacity = 1; });
+      }
+    });
   })();
 
   // background parallax: image moves opposite to scroll, clamped so edges never show
@@ -887,39 +923,86 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   (function(){
     var toggle = document.getElementById('navToggle');
     var menu = document.getElementById('mobileMenu');
-    function close(){ toggle.classList.remove('open'); menu.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
-    toggle.addEventListener('click', function(){
-      var isOpen = menu.classList.toggle('open');
-      toggle.classList.toggle('open', isOpen);
-      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    });
-    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', close); });
+    var pill = menu.closest('.nav-pill');
+    function set(open){
+      menu.classList.toggle('open', open);
+      toggle.classList.toggle('open', open);
+      pill.classList.toggle('menu-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    toggle.addEventListener('click', function(){ set(!menu.classList.contains('open')); });
+    menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ set(false); }); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') set(false); });
+    document.addEventListener('click', function(e){ if (!pill.contains(e.target)) set(false); });
   })();
 
-  // FAQ accordion
-  // (inline onclick handles toggling; no extra JS needed)
+  // FAQ accordion: one answer open at a time; works with mouse and keyboard (Enter / Space)
+  (function(){
+    var items = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+    function set(item, open){
+      item.classList.toggle('open', open);
+      item.querySelector('.faq-q').setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function toggle(item){
+      var willOpen = !item.classList.contains('open');
+      items.forEach(function(i){ if (i !== item) set(i, false); });
+      set(item, willOpen);
+    }
+    items.forEach(function(item){
+      var q = item.querySelector('.faq-q');
+      q.setAttribute('role', 'button');
+      q.setAttribute('tabindex', '0');
+      set(item, item.classList.contains('open'));
+      item.addEventListener('click', function(){ toggle(item); });
+      q.addEventListener('keydown', function(e){
+        if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggle(item); }
+      });
+    });
+  })();
 
-  // testimonial carousel — 2 fixed pages of 2 cards each
+  // testimonial carousel: pages follow how many cards fit (2 on desktop/tablet, 1 on phones),
+  // dots are rebuilt to match, and swiping keeps the active dot in sync
   (function(){
     var track = document.getElementById('carousel');
     var cards = track.querySelectorAll('.carousel-card');
-    var dots = document.querySelectorAll('#carDots .dot');
-    var perPage = 2;
-    var pageCount = Math.ceil(cards.length / perPage);
-    var current = 0;
-    function pageStep(){
-      var gap = parseFloat(getComputedStyle(track).gap) || 20;
-      return (cards[0].getBoundingClientRect().width + gap) * perPage;
+    var dotsWrap = document.getElementById('carDots');
+    var perPage = 2, pageCount = 1, current = 0, dots = [];
+    function gap(){ return parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 20; }
+    function cardStep(){ return cards[0].getBoundingClientRect().width + gap(); }
+    function layout(){
+      perPage = Math.max(1, Math.round((track.clientWidth + gap()) / cardStep()));
+      pageCount = Math.ceil(cards.length / perPage);
+      dotsWrap.innerHTML = '';
+      dots = [];
+      for (var i = 0; i < pageCount; i++){
+        var d = document.createElement('span');
+        d.className = 'dot';
+        d.addEventListener('click', (function(idx){ return function(){ goTo(idx); }; })(i));
+        dotsWrap.appendChild(d);
+        dots.push(d);
+      }
+      current = Math.min(current, pageCount - 1);
+      mark(current);
     }
+    function mark(idx){ dots.forEach(function(d, i){ d.classList.toggle('active', i === idx); }); }
     function goTo(idx){
       idx = Math.max(0, Math.min(idx, pageCount - 1));
       current = idx;
-      track.scrollTo({left: idx * pageStep(), behavior:'smooth'});
-      dots.forEach(function(d, i){ d.classList.toggle('active', i === idx); });
+      track.scrollTo({left: idx * perPage * cardStep(), behavior:'smooth'});
+      mark(idx);
     }
     document.getElementById('carPrev').addEventListener('click', function(){ goTo(current - 1); });
     document.getElementById('carNext').addEventListener('click', function(){ goTo(current + 1); });
-    dots.forEach(function(d, idx){ d.addEventListener('click', function(){ goTo(idx); }); });
+    var t;
+    track.addEventListener('scroll', function(){
+      clearTimeout(t);
+      t = setTimeout(function(){
+        current = Math.min(pageCount - 1, Math.round(track.scrollLeft / (perPage * cardStep())));
+        mark(current);
+      }, 80);
+    }, {passive: true});
+    window.addEventListener('resize', layout);
+    layout();
   })();
 </script>
 </body>
